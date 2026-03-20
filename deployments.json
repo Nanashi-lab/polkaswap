@@ -1,0 +1,25 @@
+{
+  "chainId": 420420417,
+  "network": "polkadotTestnet",
+  "deployer": "0x0b610DCCee4B3aA90D98243Ca84DB1F65592CF9A",
+  "contracts": {
+    "wdot": "0x4141e311fbced5abe3169d9eddf384a39cf144c3",
+    "factory": "0xf06956c91ee3725a08037ba4853f48537ab5d174",
+    "router": "0x00a2126925ddb5c57d1b6812e352eff13dd3a03f"
+  },
+  "pairs": {
+    "DOT_USDT": "0x71Cd6d4dfa71A5C6FaD4e7450A52c71012957533",
+    "DOT_USDC": "0x12E81640EBA646B64440070dB16C384182Fc879e"
+  },
+  "precompiles": {
+    "USDT": "0xf07e99b84e1fa880b2228e722f1f994efa2cb9cd",
+    "USDC": "0x0000053900000000000000000000000001200000"
+  },
+  "initCodeHash": "0x31f514261b703e2dc3a69a0ae48a95b885a0bad89e55e65a2dc84411de7ead0d",
+  "liquiditySeeded": true,
+  "swapVerified": true,
+  "deployedAt": "2026-03-20T07:23:39.202Z",
+  "mockTokens": {
+    "USDT": "0xf07e99b84e1fa880b2228e722f1f994efa2cb9cd"
+  }
+}

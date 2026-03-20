@@ -1,0 +1,39 @@
+# dependencies
+node_modules/
+
+# hardhat
+cache/
+artifacts/
+
+# env & secrets
+.env
+.env.local
+.env*.local
+*.pem
+
+# personal notes & secrets — NEVER commit
+user.md
+frontend/something.md
+
+# planning docs (AI assistant working files)
+.planning/
+
+# misc project docs (not part of the app)
+project.md
+hackathon.md
+demo.md
+voiceover.md
+CLAUDE.md
+
+# OS
+.DS_Store
+Thumbs.db
+
+# debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# typescript build info
+*.tsbuildinfo
